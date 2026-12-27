@@ -1,0 +1,13 @@
+{
+  "weight_increment": 2,
+  "max_reps": 10,
+  "progression": [
+    [{"weight": 26, "reps": 10}, {"weight": 24, "reps": 8}, {"weight": 22, "reps": 6}],
+    [{"weight": 22, "reps": 9}, {"weight": 22, "reps": 9}, {"weight": 22, "reps": 9}],
+    [{"weight": 22, "reps": 10}, {"weight": 22, "reps": 9}, {"weight": 22, "reps": 9}],
+    [{"weight": 22, "reps": 10}, {"weight": 22, "reps": 10}, {"weight": 22, "reps": 9}],
+    [{"weight": 22, "reps": 10}, {"weight": 22, "reps": 10}, {"weight": 22, "reps": 10}],
+    [{"weight": 24, "reps": 10}, {"weight": 22, "reps": 10}, {"weight": 22, "reps": 10}],
+    [{"weight": 24, "reps": 10}, {"weight": 24, "reps": 10}, {"weight": 22, "reps": 10}]
+  ]
+}
