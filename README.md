@@ -1,6 +1,7 @@
 # Progressive overload
 
-This repository contains testing examples used the the various libraries to ensure consistent results.
+This repository contains testing examples used the the various libraries to
+ensure consistent results.
 
 ## Libraries
 
