@@ -2,13 +2,13 @@
   "weight-increment": 1,
   "maximum-reps": 12,
   "progression": [
-    [{"sets": 3, "reps": 10}, {"sets": 3, "reps": 10}, {"sets": 3, "reps": 10}],
-    [{"sets": 3, "reps": 11}, {"sets": 3, "reps": 10}, {"sets": 3, "reps": 10}],
-    [{"sets": 3, "reps": 11}, {"sets": 3, "reps": 11}, {"sets": 3, "reps": 10}],
-    [{"sets": 3, "reps": 11}, {"sets": 3, "reps": 11}, {"sets": 3, "reps": 11}],
-    [{"sets": 3, "reps": 12}, {"sets": 3, "reps": 11}, {"sets": 3, "reps": 11}],
-    [{"sets": 3, "reps": 12}, {"sets": 3, "reps": 11}, {"sets": 3, "reps": 11}],
-    [{"sets": 3, "reps": 12}, {"sets": 3, "reps": 12}, {"sets": 3, "reps": 12}],
-    [{"sets": 4, "reps": 10}, {"sets": 3, "reps": 12}, {"sets": 3, "reps": 11}]
+    [{"weight": 3, "reps": 10}, {"weight": 3, "reps": 10}, {"weight": 3, "reps": 10}],
+    [{"weight": 3, "reps": 11}, {"weight": 3, "reps": 10}, {"weight": 3, "reps": 10}],
+    [{"weight": 3, "reps": 11}, {"weight": 3, "reps": 11}, {"weight": 3, "reps": 10}],
+    [{"weight": 3, "reps": 11}, {"weight": 3, "reps": 11}, {"weight": 3, "reps": 11}],
+    [{"weight": 3, "reps": 12}, {"weight": 3, "reps": 11}, {"weight": 3, "reps": 11}],
+    [{"weight": 3, "reps": 12}, {"weight": 3, "reps": 12}, {"weight": 3, "reps": 11}],
+    [{"weight": 3, "reps": 12}, {"weight": 3, "reps": 12}, {"weight": 3, "reps": 12}],
+    [{"weight": 4, "reps": 10}, {"weight": 3, "reps": 12}, {"weight": 3, "reps": 11}]
   ]
 }
