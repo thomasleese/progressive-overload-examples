@@ -1,10 +1,6 @@
 # Progressive overload
 
-Progressive overload is a method of strength training and hypertrophy training that advocates for the gradual increase of the stress placed upon the musculoskeletal and nervous system.
-
-## Testing examples
-
-This repository [contains testing examples](examples) used the the various libraries to ensure consistent results.
+This repository contains testing examples used the the various libraries to ensure consistent results.
 
 ## Libraries
 
